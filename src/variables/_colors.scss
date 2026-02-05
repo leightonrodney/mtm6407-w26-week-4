@@ -1,0 +1,29 @@
+@use 'sass:map';
+
+$colors: (
+    'blue': #0047AB,
+    'green': #228B22,
+    'red': #EE4B2B,
+    'black': #000000,
+    'white': #FFFFFF,
+    'gray': #899499,
+);
+
+@each $color-name, $color-value in $colors {
+    .bg-#{$color-name} {
+        background-color: $color-value;
+    }
+
+    .text-#{$color-name} {
+        color: $color-value;
+    }
+}
+
+
+$theme: (
+    'primary': map.get($colors, 'blue'),
+    'success': map.get($colors, 'green'),
+    'error': map.get($colors, 'red'),
+    'light': map.get($colors, 'black'),
+    'dark': map.get($colors, 'white')
+);

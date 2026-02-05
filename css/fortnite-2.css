@@ -1,0 +1,266 @@
+@import url("https://fonts.googleapis.com/css2?family=Electrolize&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap");
+/***
+    The new CSS reset - version 1.11.3 (last updated 25.08.2024)
+    GitHub page: https://github.com/elad2412/the-new-css-reset
+***/
+*:where(:not(html, iframe, canvas, img, svg, video, audio):not(svg *, symbol *)) {
+  all: unset;
+  display: revert;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+a, button {
+  cursor: revert;
+}
+
+ol, ul, menu, summary {
+  list-style: none;
+}
+
+ol {
+  counter-reset: revert;
+}
+
+img {
+  max-inline-size: 100%;
+  max-block-size: 100%;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+input, textarea {
+  -webkit-user-select: auto;
+}
+
+textarea {
+  white-space: revert;
+}
+
+meter {
+  -webkit-appearance: revert;
+  appearance: revert;
+}
+
+:where(pre) {
+  all: revert;
+  box-sizing: border-box;
+}
+
+::placeholder {
+  color: unset;
+}
+
+:where([hidden]) {
+  display: none;
+}
+
+:where([contenteditable]:not([contenteditable=false])) {
+  -moz-user-modify: read-write;
+  -webkit-user-modify: read-write;
+  overflow-wrap: break-word;
+  -webkit-line-break: after-white-space;
+  -webkit-user-select: auto;
+}
+
+:where([draggable=true]) {
+  -webkit-user-drag: element;
+}
+
+:where(dialog:modal) {
+  all: revert;
+  box-sizing: border-box;
+}
+
+::-webkit-details-marker {
+  display: none;
+}
+
+.text-sm {
+  font-size: 12px;
+}
+
+.text-md {
+  font-size: 18px;
+}
+
+.text-lg {
+  font-size: 36px;
+}
+
+.text-xl {
+  font-size: 50px;
+}
+
+.text-2xl {
+  font-size: 64px;
+}
+
+.text-3xl {
+  font-size: 72px;
+}
+
+.bg-blue {
+  background-color: #0047AB;
+}
+
+.text-blue {
+  color: #0047AB;
+}
+
+.bg-green {
+  background-color: #228B22;
+}
+
+.text-green {
+  color: #228B22;
+}
+
+.bg-red {
+  background-color: #EE4B2B;
+}
+
+.text-red {
+  color: #EE4B2B;
+}
+
+.bg-black {
+  background-color: #000000;
+}
+
+.text-black {
+  color: #000000;
+}
+
+.bg-white {
+  background-color: #FFFFFF;
+}
+
+.text-white {
+  color: #FFFFFF;
+}
+
+.bg-gray {
+  background-color: #899499;
+}
+
+.text-gray {
+  color: #899499;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #0047AB;
+  border: 1px solid #0047AB;
+}
+
+.btn-success {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #228B22;
+  border: 1px solid #228B22;
+}
+
+.btn-error {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #EE4B2B;
+  border: 1px solid #EE4B2B;
+}
+
+.btn-light {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #000000;
+  color: #FFFFFF;
+  border: 1px solid #000000;
+}
+
+.btn-dark {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #FFFFFF;
+  color: #000000;
+  border: 1px solid #000000;
+}
+
+h1 {
+  font-family: "Press Start 2P", system-ui;
+  font-size: 50px;
+}
+
+h2 {
+  font-family: "Press Start 2P", system-ui;
+  font-size: 36px;
+}
+
+h3 {
+  font-family: "Press Start 2P", system-ui;
+}
+
+h4 {
+  font-family: "Press Start 2P", system-ui;
+}
+
+h5 {
+  font-family: "Press Start 2P", system-ui;
+}
+
+h6 {
+  font-family: "Press Start 2P", system-ui;
+}
+
+body {
+  font-family: "Electrolize", sans-serif;
+}
+
+p {
+  font-family: "Electrolize", sans-serif;
+}
+
+ul, dl, ol {
+  font-family: "Electrolize", sans-serif;
+}
+
+button {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  background-color: #899499;
+  color: #FFFFFF;
+  border: 1px solid none;
+}
+
+/*# sourceMappingURL=fortnite-2.css.map */
